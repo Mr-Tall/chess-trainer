@@ -1,55 +1,36 @@
-# Chess Coach (Free ChessReps-style Trainer)
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A free, lightweight chess opening trainer for friends.  
-Learn openings through “reps” (repeatable lines), explore different routes/branches, and spar against a Stockfish bot to practice converting opening advantage into real games.
+## Getting Started
 
-## What this app does
+First, run the development server:
 
-### ✅ Opening Reps (like Chessreps)
-- Pick an opening (e.g., London, Caro-Kann, Sicilian)
-- Train lines as “reps”:
-  - You’re shown a position and must play the correct move
-  - The app checks correctness and keeps you on track
-- Supports branching routes (multiple correct responses depending on opponent moves)
-
-### ✅ Explore Mode
-- Browse the opening tree like a map
-- Click through moves and see where each route leads
-- Add notes to a position (optional)
-
-### ✅ Play vs Stockfish
-- Play from the start position **or from any opening position**
-- Stockfish runs locally in the browser (WASM) so it’s free
-- Adjustable skill level / depth
-
-## Tech stack
-- **Next.js (App Router) + TypeScript**
-- **chess.js** for move legality + PGN/FEN handling
-- **react-chessboard** (or similar) for board UI
-- **Stockfish (WASM)** for bot play (client-side)
-- Storage (pick one):
-  - v1: local JSON + `localStorage` (fastest to ship)
-  - later: Supabase/Firebase if you want accounts + cloud sync
-
-## MVP scope (what we’re building first)
-**Goal:** A working training loop + opening data + Stockfish sparring.
-
-**MVP includes:**
-1. Opening picker
-2. Training mode (prompt → user move → feedback → next)
-3. Simple opening tree support (branching)
-4. Import lines via PGN
-5. Play vs Stockfish from any position
-
-**Later upgrades (nice-to-have):**
-- Spaced repetition scheduling
-- Accuracy stats per opening
-- Friends leaderboard (only if you want accounts)
-- Mobile-first polishing
-
-## Getting started
-
-### 1) Create the project
 ```bash
-npx create-next-app@latest chess-coach --ts --app
-cd chess-coach
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
